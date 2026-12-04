@@ -1,0 +1,60 @@
+name: Build SpeedCoachOCPro IPA
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-ipa:
+    name: Build iOS IPA (Xcode / macos-15)
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Show Xcode & SDK Environment
+        run: |
+          xcodebuild -version
+          xcodebuild -showsdks
+
+      - name: Build SpeedCoachOCPro (Release, generic iOS)
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project SpeedCoachOCPro.xcodeproj \
+            -scheme SpeedCoachOCPro \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
+            clean build
+
+      - name: Package SpeedCoachOCPro.ipa
+        run: |
+          APP_PATH="build/DerivedData/Build/Products/Release-iphoneos/SpeedCoachOCPro.app"
+          if [ ! -d "$APP_PATH" ]; then
+            echo "ERROR: Built .app bundle not found at $APP_PATH"
+            find build/DerivedData/Build/Products -maxdepth 3
+            exit 1
+          fi
+
+          rm -rf build/Payload build/SpeedCoachOCPro.ipa
+          mkdir -p build/Payload
+          cp -R "$APP_PATH" build/Payload/
+          (cd build && zip -r -9 SpeedCoachOCPro.ipa Payload)
+
+          echo "=== Verifying IPA contents ==="
+          ls -lh build/SpeedCoachOCPro.ipa
+          unzip -l build/SpeedCoachOCPro.ipa | head -n 40
+
+      - name: Upload SpeedCoachOCPro.ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SpeedCoachOCPro-IPA
+          path: build/SpeedCoachOCPro.ipa
+          retention-days: 30

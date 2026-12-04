@@ -1,0 +1,396 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		66AB713D27755022A9A5247E /* SpeedCoachOCProApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 883098CB9F36A69480C69807 /* SpeedCoachOCProApp.swift */; };
+		E37418BDA5AF7B984520E98F /* AudioMetronomeEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F7DAE4D52700191FD9A7F4D /* AudioMetronomeEngine.swift */; };
+		0D1361D720B10A9476A53D38 /* LocationGPSEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8C24779F25951C6EBF16815 /* LocationGPSEngine.swift */; };
+		49C90143DD396BDEED55B9E8 /* MotionSPMEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B260B2E943BCFE4F1F404A14 /* MotionSPMEngine.swift */; };
+		B68E0A44D3F9D13F819C0A53 /* WorkoutModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84D6A828D6201D8679E990BF /* WorkoutModels.swift */; };
+		2243B022251A6EC4D84E1FF4 /* ExportManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E534396814E0914D53EF2EA /* ExportManager.swift */; };
+		90513AEB6A8D679165A6E022 /* WorkoutStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 896F165E1DEDCA1A314843B6 /* WorkoutStore.swift */; };
+		8EE36E40DE81AA63B9F252A5 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 347F19482B25F9221900718E /* AppTheme.swift */; };
+		5E64CAB4D57DB0C21AFA8642 /* WorkoutViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0973117E363AC65C3AC6AE /* WorkoutViewModel.swift */; };
+		6B6A2A8721A81371D1E61F96 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D08F71EEA9ED9A52C10B719B /* ContentView.swift */; };
+		385DC6B9852F9136A246036B /* CountdownOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D37E248ABBA0A38F9E2A95B /* CountdownOverlayView.swift */; };
+		A7EFD555ACC5EE975E574BEC /* FullscreenMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C591376B44551E03E582F6E /* FullscreenMapView.swift */; };
+		2BBB46CF17F1B4256A7148EA /* HUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EEA508FAD4BB6C692AF1D71 /* HUDView.swift */; };
+		16A36E2F501766A066441B23 /* HistoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB2D12B5FF5944E9FCD6CA67 /* HistoryListView.swift */; };
+		4C6D40876FEE7272F8B2D82F /* ReportChartsPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C0C55577E057E7BC2A07E86 /* ReportChartsPage.swift */; };
+		0F95A557CF1AB74257C453EB /* ReportMetricsMapPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE18C3A160CC38FCF7C37CFF /* ReportMetricsMapPage.swift */; };
+		E3CF854F09973FC34D5A2C45 /* ReportSplitsPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 951FCBA8997E986DCE627087 /* ReportSplitsPage.swift */; };
+		46340499DDAB5BE8098C12D8 /* ReportSummaryPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C81AE9E843558AC3CD5BC0B /* ReportSummaryPage.swift */; };
+		8D58B76DC5AAD0948206E697 /* ReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41F7031DF6DEC8FC1D925C43 /* ReportView.swift */; };
+		CD8E67BF9B0672C8BC84C7BC /* SplitToastView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F0A4B66AE9B1AECD200B86 /* SplitToastView.swift */; };
+		373CA3F94CD22298373742B8 /* WaterLockBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C99E4374B9D955AA55F07B6D /* WaterLockBarView.swift */; };
+		EB3055DAD513731D4A157243 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3F48DF4F3860AD99D8ED0721 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		883098CB9F36A69480C69807 /* SpeedCoachOCProApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpeedCoachOCProApp.swift"; sourceTree = "<group>"; };
+		5F7DAE4D52700191FD9A7F4D /* AudioMetronomeEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AudioMetronomeEngine.swift"; sourceTree = "<group>"; };
+		E8C24779F25951C6EBF16815 /* LocationGPSEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocationGPSEngine.swift"; sourceTree = "<group>"; };
+		B260B2E943BCFE4F1F404A14 /* MotionSPMEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MotionSPMEngine.swift"; sourceTree = "<group>"; };
+		84D6A828D6201D8679E990BF /* WorkoutModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkoutModels.swift"; sourceTree = "<group>"; };
+		1E534396814E0914D53EF2EA /* ExportManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExportManager.swift"; sourceTree = "<group>"; };
+		896F165E1DEDCA1A314843B6 /* WorkoutStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkoutStore.swift"; sourceTree = "<group>"; };
+		347F19482B25F9221900718E /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppTheme.swift"; sourceTree = "<group>"; };
+		5D0973117E363AC65C3AC6AE /* WorkoutViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WorkoutViewModel.swift"; sourceTree = "<group>"; };
+		D08F71EEA9ED9A52C10B719B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		7D37E248ABBA0A38F9E2A95B /* CountdownOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CountdownOverlayView.swift"; sourceTree = "<group>"; };
+		6C591376B44551E03E582F6E /* FullscreenMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FullscreenMapView.swift"; sourceTree = "<group>"; };
+		2EEA508FAD4BB6C692AF1D71 /* HUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HUDView.swift"; sourceTree = "<group>"; };
+		DB2D12B5FF5944E9FCD6CA67 /* HistoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HistoryListView.swift"; sourceTree = "<group>"; };
+		5C0C55577E057E7BC2A07E86 /* ReportChartsPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReportChartsPage.swift"; sourceTree = "<group>"; };
+		DE18C3A160CC38FCF7C37CFF /* ReportMetricsMapPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReportMetricsMapPage.swift"; sourceTree = "<group>"; };
+		951FCBA8997E986DCE627087 /* ReportSplitsPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReportSplitsPage.swift"; sourceTree = "<group>"; };
+		4C81AE9E843558AC3CD5BC0B /* ReportSummaryPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReportSummaryPage.swift"; sourceTree = "<group>"; };
+		41F7031DF6DEC8FC1D925C43 /* ReportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ReportView.swift"; sourceTree = "<group>"; };
+		A1F0A4B66AE9B1AECD200B86 /* SplitToastView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SplitToastView.swift"; sourceTree = "<group>"; };
+		C99E4374B9D955AA55F07B6D /* WaterLockBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WaterLockBarView.swift"; sourceTree = "<group>"; };
+		3F48DF4F3860AD99D8ED0721 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E11324A5BC4F0A7FA438F642 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6D69E8A33179135C6F6D025C /* SpeedCoachOCPro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpeedCoachOCPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		36EB1D47FD0C4494C7029670 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AFA8F3B4F4B9C1E24513B3B8 = {
+			isa = PBXGroup;
+			children = (
+				A4EE3B66D5AB07C7E796B00F /* SpeedCoachOCPro */,
+				8C1969BC5989E871C77EB3CC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A4EE3B66D5AB07C7E796B00F /* SpeedCoachOCPro */ = {
+			isa = PBXGroup;
+			children = (
+				212B3758D9A02E43B3111A45 /* App */,
+				B3132E139B05AEDF3E8B8DF1 /* Engines */,
+				537589441B76EA165F23EABC /* Models */,
+				955079C25BF80F42254021BD /* Storage */,
+				736D3D22F41D873C52287878 /* Theme */,
+				006C33387688E73417DA85DD /* ViewModels */,
+				C3E649AE6FBC41A1C5956252 /* Views */,
+				3F48DF4F3860AD99D8ED0721 /* Assets.xcassets */,
+				E11324A5BC4F0A7FA438F642 /* Info.plist */,
+			);
+			path = SpeedCoachOCPro;
+			sourceTree = "<group>";
+		};
+		8C1969BC5989E871C77EB3CC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6D69E8A33179135C6F6D025C /* SpeedCoachOCPro.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		212B3758D9A02E43B3111A45 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				883098CB9F36A69480C69807 /* SpeedCoachOCProApp.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		B3132E139B05AEDF3E8B8DF1 /* Engines */ = {
+			isa = PBXGroup;
+			children = (
+				5F7DAE4D52700191FD9A7F4D /* AudioMetronomeEngine.swift */,
+				E8C24779F25951C6EBF16815 /* LocationGPSEngine.swift */,
+				B260B2E943BCFE4F1F404A14 /* MotionSPMEngine.swift */,
+			);
+			path = "Engines";
+			sourceTree = "<group>";
+		};
+		537589441B76EA165F23EABC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				84D6A828D6201D8679E990BF /* WorkoutModels.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		955079C25BF80F42254021BD /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				1E534396814E0914D53EF2EA /* ExportManager.swift */,
+				896F165E1DEDCA1A314843B6 /* WorkoutStore.swift */,
+			);
+			path = "Storage";
+			sourceTree = "<group>";
+		};
+		736D3D22F41D873C52287878 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				347F19482B25F9221900718E /* AppTheme.swift */,
+			);
+			path = "Theme";
+			sourceTree = "<group>";
+		};
+		006C33387688E73417DA85DD /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				5D0973117E363AC65C3AC6AE /* WorkoutViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		C3E649AE6FBC41A1C5956252 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D08F71EEA9ED9A52C10B719B /* ContentView.swift */,
+				7D37E248ABBA0A38F9E2A95B /* CountdownOverlayView.swift */,
+				6C591376B44551E03E582F6E /* FullscreenMapView.swift */,
+				2EEA508FAD4BB6C692AF1D71 /* HUDView.swift */,
+				DB2D12B5FF5944E9FCD6CA67 /* HistoryListView.swift */,
+				5C0C55577E057E7BC2A07E86 /* ReportChartsPage.swift */,
+				DE18C3A160CC38FCF7C37CFF /* ReportMetricsMapPage.swift */,
+				951FCBA8997E986DCE627087 /* ReportSplitsPage.swift */,
+				4C81AE9E843558AC3CD5BC0B /* ReportSummaryPage.swift */,
+				41F7031DF6DEC8FC1D925C43 /* ReportView.swift */,
+				A1F0A4B66AE9B1AECD200B86 /* SplitToastView.swift */,
+				C99E4374B9D955AA55F07B6D /* WaterLockBarView.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		383690882752F1C9C363933B /* SpeedCoachOCPro */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EB19323742E2F4C9BAB7CDDB /* Build configuration list for PBXNativeTarget "SpeedCoachOCPro" */;
+			buildPhases = (
+				70B24E00A82C2CF64C4B573F /* Sources */,
+				36EB1D47FD0C4494C7029670 /* Frameworks */,
+				03D8259F1CD95082C480E7DF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SpeedCoachOCPro;
+			productName = SpeedCoachOCPro;
+			productReference = 6D69E8A33179135C6F6D025C /* SpeedCoachOCPro.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FDD061235AEB99ECE5FBAF51 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					383690882752F1C9C363933B = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 4660DFD8E470984470C2D6A1 /* Build configuration list for PBXProject "SpeedCoachOCPro" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-HK";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-HK",
+			);
+			mainGroup = AFA8F3B4F4B9C1E24513B3B8;
+			productRefGroup = 8C1969BC5989E871C77EB3CC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				383690882752F1C9C363933B /* SpeedCoachOCPro */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		03D8259F1CD95082C480E7DF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB3055DAD513731D4A157243 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		70B24E00A82C2CF64C4B573F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66AB713D27755022A9A5247E /* SpeedCoachOCProApp.swift in Sources */,
+				E37418BDA5AF7B984520E98F /* AudioMetronomeEngine.swift in Sources */,
+				0D1361D720B10A9476A53D38 /* LocationGPSEngine.swift in Sources */,
+				49C90143DD396BDEED55B9E8 /* MotionSPMEngine.swift in Sources */,
+				B68E0A44D3F9D13F819C0A53 /* WorkoutModels.swift in Sources */,
+				2243B022251A6EC4D84E1FF4 /* ExportManager.swift in Sources */,
+				90513AEB6A8D679165A6E022 /* WorkoutStore.swift in Sources */,
+				8EE36E40DE81AA63B9F252A5 /* AppTheme.swift in Sources */,
+				5E64CAB4D57DB0C21AFA8642 /* WorkoutViewModel.swift in Sources */,
+				6B6A2A8721A81371D1E61F96 /* ContentView.swift in Sources */,
+				385DC6B9852F9136A246036B /* CountdownOverlayView.swift in Sources */,
+				A7EFD555ACC5EE975E574BEC /* FullscreenMapView.swift in Sources */,
+				2BBB46CF17F1B4256A7148EA /* HUDView.swift in Sources */,
+				16A36E2F501766A066441B23 /* HistoryListView.swift in Sources */,
+				4C6D40876FEE7272F8B2D82F /* ReportChartsPage.swift in Sources */,
+				0F95A557CF1AB74257C453EB /* ReportMetricsMapPage.swift in Sources */,
+				E3CF854F09973FC34D5A2C45 /* ReportSplitsPage.swift in Sources */,
+				46340499DDAB5BE8098C12D8 /* ReportSummaryPage.swift in Sources */,
+				8D58B76DC5AAD0948206E697 /* ReportView.swift in Sources */,
+				CD8E67BF9B0672C8BC84C7BC /* SplitToastView.swift in Sources */,
+				373CA3F94CD22298373742B8 /* WaterLockBarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F937EAD98F89051153650ED7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4203A6DDA0C53FC541AF2B4C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		469E6EB831C4C2018799D49A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SpeedCoachOCPro/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kg113221.speedcoachocpro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E1C11CA88C93F48E1FB8DA0E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SpeedCoachOCPro/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kg113221.speedcoachocpro;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4660DFD8E470984470C2D6A1 /* Build configuration list for PBXProject "SpeedCoachOCPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F937EAD98F89051153650ED7 /* Debug */,
+				4203A6DDA0C53FC541AF2B4C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EB19323742E2F4C9BAB7CDDB /* Build configuration list for PBXNativeTarget "SpeedCoachOCPro" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				469E6EB831C4C2018799D49A /* Debug */,
+				E1C11CA88C93F48E1FB8DA0E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FDD061235AEB99ECE5FBAF51 /* Project object */;
+}
